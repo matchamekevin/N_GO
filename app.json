@@ -1,29 +1,56 @@
 {
   "expo": {
-    "name": "N_GO",
-    "slug": "N_GO",
+    "name": "SOTRAL - Transport Togo",
+    "slug": "sotral-transport-togo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "description": "Application officielle de transport SOTRAL pour le Togo. Achetez vos tickets de bus facilement.",
+    "primaryColor": "#1B5E20",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1B5E20"
     },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sotral.transport.togo",
+      "buildNumber": "1",
+      "infoPlist": {
+        "CFBundleDisplayName": "SOTRAL Transport",
+        "NSCameraUsageDescription": "Cette app utilise l'appareil photo pour scanner les QR codes des tickets.",
+        "NSLocationWhenInUseUsageDescription": "Cette app utilise votre localisation pour afficher les arrêts de bus à proximité.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1B5E20"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.sotral.transport.togo",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "672a3b69-dff8-43c2-b4a8-70cf5ed9f66a"
+      }
+    },
+    "owner": "matchamekevin"
   }
 }
